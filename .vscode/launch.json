@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run GUI (JavaFX) - Main",
+      "request": "launch",
+      "mainClass": "Main",
+      "projectName": "SecureCloude",
+      "vmArgs": "--module-path ${workspaceFolder}/openjfx/javafx-sdk-21.0.6/lib --add-modules=javafx.controls,javafx.fxml",
+      "classPaths": [
+        "${workspaceFolder}/out"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "Run Console (no JavaFX) - ConsoleMain",
+      "request": "launch",
+      "mainClass": "ConsoleMain",
+      "projectName": "SecureCloude",
+      "classPaths": [
+        "${workspaceFolder}/out"
+      ]
+    }
+  ]
+}
